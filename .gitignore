@@ -4,3 +4,4 @@ wgpu/
 /hello
 /hello.png
 shaders/target/
+build-mac/
