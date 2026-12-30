@@ -19,7 +19,7 @@ band: `flags |= 1 << BAND`.
 On Linux, with Clang 19 or later, [wgpu-native](https://github.com/gfx-rs/wgpu-native/releases/tag/v29.0.1.1) v29.0.1.1, and the development packages of HarfBuzz, FreeType and libpng. These are the steps for Ubuntu 24.04:
 
 ```sh
-git clone https://github.com/andcross-studio/angiogram && cd angiogram
+git clone https://github.com/future-church-company/angiogram && cd angiogram
 sudo apt-get install -y clang-19 libharfbuzz-dev libfreetype-dev libpng-dev pkg-config unzip mesa-vulkan-drivers fonts-dejavu-core
 curl -fsSLO https://github.com/gfx-rs/wgpu-native/releases/download/v29.0.1.1/wgpu-linux-x86_64-release.zip
 unzip -q wgpu-linux-x86_64-release.zip -d wgpu
