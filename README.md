@@ -36,7 +36,7 @@ brew install libpng pkg-config
 bash examples/mac.sh && build-mac/hello /System/Library/Fonts/Supplemental/Arial.ttf hello.png
 ```
 
-This repository's tests take these steps on both. This is most of [`examples/hello.c`](examples/hello.c):
+**Run `./test.sh` before you merge,** on Linux and on a Mac: it takes these steps, looks at the picture, and on Linux tries hard to break it. It needs ImageMagick there too. This is most of [`examples/hello.c`](examples/hello.c):
 
 ```c
 Draw *d = draw_open(NULL, W, H, SCALE);  // NULL: off the screen
@@ -82,7 +82,7 @@ Don't hold one machine's picture against another's: GPUs round differently.
 **Where it runs**
 - **Linux:** into a picture only. It has never opened a window there. Tried on one GPU (AMD, with Mesa's Vulkan) and with Mesa's software Vulkan.
 - **iPhone:** through Metal, in one app of ours, on one phone. You bring the `CAMetalLayer`, and there is no example.
-- **macOS:** into a picture only, and only this example, on GitHub's machines.
+- **macOS:** into a picture only, and only this example.
 - **The web, Windows and Android:** not here.
 - **From Blood:** you would have to declare its C functions yourself. A Blood face for it is still to come.
 
